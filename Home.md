@@ -15,6 +15,9 @@ Due to COVID-19, the concept of many 'spaces' has become important. As you spend
 
 ## Architecture
 There are two pages, the main page, and the other one is a recommended page. On the main page, furniture is listed similar to a basic furniture application, and the type and atmosphere can be determined through filters. In addition, products with likes are displayed at the bottom of the screen to help consumers check the products they were interested in.
+
+We used firebase for as our client database, android studio (java) for application, python for yolo, recommendation algorithm and color/mood calculation
+
 ![image](https://github.com/IMAE-SUN/new_furniture_UI/assets/87661298/b667cc81-a171-4324-80a2-c2d5b9991502)
 
 ## Demo
