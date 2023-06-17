@@ -3,10 +3,10 @@ We split marketing plans into in-school marketing and External marketing.
 
 ## In-School marketing.
 We conduct internal promotions through student councils, clubs, etc., and promotions through SNS such as Etta, Instagram, and Facebook.
-![image](https://github.com/IMAE-SUN/new_furniture_UI/assets/87661298/70456732-4a15-4953-971c-278888f43f91)
+<img src="https://github.com/IMAE-SUN/new_furniture_UI/assets/87661298/70456732-4a15-4953-971c-278888f43f91" width="200" height="200/>
 
 Use reviews and feedback for students who have used it will be conducted on Google Form to increase participation through coffee gifticons.
-![image](https://github.com/IMAE-SUN/new_furniture_UI/assets/87661298/086681aa-7b7a-4e27-9d0f-4631235bec57)
+<img src="https://github.com/IMAE-SUN/new_furniture_UI/assets/87661298/086681aa-7b7a-4e27-9d0f-4631235bec57" width="200" height="400"/>
 
 
 ## External marketing
