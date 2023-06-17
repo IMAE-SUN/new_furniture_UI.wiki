@@ -54,7 +54,7 @@ YOLO (You Only Look Once) is an algorithm used to detect objects in images or vi
 > 13. Calculate the distances using the normalized HSV values and the dataset.
 > 14. Find the minimum distance and retrieve the corresponding row from the dataset.
 
-<p align="center"><img src="https://github.com/IMAE-SUN/new_furniture_UI/assets/87661298/fdc7b4ff-24fc-4d0d-a86f-22ace9dc22d1" width="450" height="200"/></p>
+<p align="center"><img src="https://github.com/IMAE-SUN/new_furniture_UI/assets/87661298/fdc7b4ff-24fc-4d0d-a86f-22ace9dc22d1" width="300" height="150"/></p>
 
 
 ## 1. Set-up your server (GPU required) - Install CUDA
