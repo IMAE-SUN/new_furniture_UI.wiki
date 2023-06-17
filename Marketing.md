@@ -22,6 +22,28 @@ Influencer marketing promotes applications through cooperation with interior-rel
 <p align="center"><img src="https://github.com/IMAE-SUN/new_furniture_UI/assets/87661298/eae0f64d-e183-4b53-8f81-c90a5cfa1625"></p>
 
 ## SWOT
-![image](https://github.com/IMAE-SUN/new_furniture_UI/assets/87661298/7cff9828-d7e0-4bfd-a6fc-10bfe484bb61)
-![image](https://github.com/IMAE-SUN/new_furniture_UI/assets/87661298/3520b877-cf4d-4d38-b9f2-f151e2177e61)
+### Strength
+* Custom Recommendations : Provide personalized recommendations to each user based on analysis results.
+* Ease of Use : Easy-to-use interface that makes it easy for users
 
+### Weaknesses
+* Limitations of photo recognition : Apps must ensure high accuracy to accurately judge mood and style from photos.
+
+### Opportunities
+* Market Growth : Online furniture puchases and interior design is increasing.
+* Data acquisition : Collect user's furniture preferences and puchase history data.
+
+### Threats
+* Competition : Competitive apps rise, need to remain competitive.
+* Technical constraints : Updates continue to be made to provide photo analysis and recommendations.
+
+
+## Future Work
+### Limitations to Optimizations
+> Limitations
+> * Speed issues by device due to client operation.
+> * Current recommendation algorithm considers only the colors of furnitures.
+
+> Optimizations
+> * Offloading more codes to operate in server.
+> * Designing an algorithm that takes into account the design, material, and price of furniture.
