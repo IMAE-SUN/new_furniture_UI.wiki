@@ -18,7 +18,7 @@ There are two pages, the main page, and the other one is a recommended page. On 
 
 We used firebase for as our client database, android studio (java) for application, python for yolo, recommendation algorithm and color/mood calculation
 
-<p align="center"><img src="https://github.com/IMAE-SUN/new_furniture_UI/assets/87661298/b667cc81-a171-4324-80a2-c2d5b9991502" width="600" height="550"></p>
+<p align="center"><img src="https://github.com/IMAE-SUN/new_furniture_UI/assets/87661298/b667cc81-a171-4324-80a2-c2d5b9991502" width="650" height="550"></p>
 
 ## Demo
 [https://github.com/IMAE-SUN/new_furniture_UI/wiki/Demo](https://github.com/IMAE-SUN/new_furniture_UI/wiki/Demo)
