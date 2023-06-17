@@ -26,13 +26,14 @@ YOLO (You Only Look Once) is an algorithm used to detect objects in images or vi
 > 8. Get the cluster labels and centroids.
 > 9. Calculate the percentage of pixels in each cluster.
 > 10. Plot a pie chart to visualize the color distribution.
-`import numpy as np
-import pandas as pd
-import matplotlib.pyplot as plt
-import cv2
-from sklearn.cluster import KMeans
-import sys
-from  PIL  import Image`
+
+`import numpy as np`
+`import pandas as pd`
+`import matplotlib.pyplot as plt`
+`import cv2`
+`from sklearn.cluster import KMeans`
+`import sys`
+`from  PIL  import Image`
 
 # Mood Classifier
 
