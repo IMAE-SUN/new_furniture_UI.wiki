@@ -42,7 +42,7 @@ Get recommendation
 ***
 
 
-## Demo Video
+## Video
 
 
 ## Presentation (PPT)
