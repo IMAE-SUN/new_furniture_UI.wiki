@@ -32,6 +32,7 @@ To clone our Git repository using the command method, execute the following step
 > 1. Open a command prompt or terminal.
 > 2. Navigate to the directory where you want to clone the repository.
 > 3. Run the following command:
+
 `git clone https://github.com/your-username/your-repository.git`
 
 Replace your-username with your GitHub username and your-repository with the name of your repository.
