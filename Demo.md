@@ -46,6 +46,6 @@ Get recommendation
 
 
 ## Presentation (Slides)
-[졸작3_presentation.pdf](https://github.com/IMAE-SUN/new_furniture_UI/files/11778813/3_presentation.pdf)
+[gradProject3_presentation.pdf](https://github.com/IMAE-SUN/new_furniture_UI/files/11778813/3_presentation.pdf)
 
 
