@@ -1,7 +1,7 @@
 # Welcome
 This is a 가나다 (furniture recommendation application) API document. Here you'll find all the documentation you need to get up and running with our API.
 
-# Yolov5
+# [YOLOv5](https://github.com/ultralytics/yolov5)
 What is Yolo?
 YOLO (You Only Look Once) is an algorithm used to detect objects in images or videos. Here's a simplified explanation:
 > 1. Dividing the Image: YOLO takes an image and divides it into a grid of smaller cells.
@@ -14,6 +14,27 @@ YOLO (You Only Look Once) is an algorithm used to detect objects in images or vi
 [YOLOv5](https://github.com/ultralytics/yolov5)
 <p align="center"><img src="https://github.com/IMAE-SUN/new_furniture_UI/assets/87661298/7bb32d83-2d55-4666-80a7-fe48a33cb3aa" width="200" height="200"/></p>
 
+
+# Color extraction
+> 1. Load and prepare the image.
+> 2. Apply image processing techniques to extract edges and create a mask.
+> 3. Apply the mask to the original image to obtain the foreground.
+> 4. Convert the foreground image to RGBA format.
+> 5. Replace white pixels with transparency.
+> 6. Save the modified image as 'img.png'.
+> 7. Perform K-means clustering on the modified image to identify color clusters.
+> 8. Get the cluster labels and centroids.
+> 9. Calculate the percentage of pixels in each cluster.
+> 10. Plot a pie chart to visualize the color distribution.
+`import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+import cv2
+from sklearn.cluster import KMeans
+import sys
+from  PIL  import Image`
+
+# Mood Classifier
 
 
 ## 1. Set-up your server (GPU required) - Install CUDA
