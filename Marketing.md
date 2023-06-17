@@ -9,7 +9,7 @@ We conduct internal promotions through student councils, clubs, etc., and promot
 
 Use reviews and feedback for students who have used it will be conducted on Google Form to increase participation through coffee gifticons.
 
-<p align="center"><img src="https://github.com/IMAE-SUN/new_furniture_UI/assets/87661298/086681aa-7b7a-4e27-9d0f-4631235bec57" width="200" height="350"/></p>
+<p align="center"><img src="https://github.com/IMAE-SUN/new_furniture_UI/assets/87661298/086681aa-7b7a-4e27-9d0f-4631235bec57" width="250" height="350"/></p>
 
 
 ## External marketing
