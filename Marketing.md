@@ -21,3 +21,7 @@ Social media marketing implements marketing strategies using visual social media
 Influencer marketing promotes applications through cooperation with interior-related influencers.
 <p align="center"><img src="https://github.com/IMAE-SUN/new_furniture_UI/assets/87661298/eae0f64d-e183-4b53-8f81-c90a5cfa1625"></p>
 
+## SWOT
+![image](https://github.com/IMAE-SUN/new_furniture_UI/assets/87661298/7cff9828-d7e0-4bfd-a6fc-10bfe484bb61)
+![image](https://github.com/IMAE-SUN/new_furniture_UI/assets/87661298/3520b877-cf4d-4d38-b9f2-f151e2177e61)
+
