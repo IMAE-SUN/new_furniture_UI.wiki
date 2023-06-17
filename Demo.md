@@ -1,6 +1,6 @@
 ## Image
 Sign In / Sign Up
-<img src="https://github.com/IMAE-SUN/new_furniture_UI/assets/87661298/3b968376-dcdd-4f3c-b355-dc4c99ef0f1c" width="300" height="550"/>
+<img src="https://github.com/IMAE-SUN/new_furniture_UI/assets/87661298/3b968376-dcdd-4f3c-b355-dc4c99ef0f1c" width="270" height="550"/>
 
 Pre-rate (click what you want)
 <img src="https://github.com/IMAE-SUN/new_furniture_UI/assets/87661298/48ead4f2-26ea-4f5e-8a5c-0fa3001654b8" width="350" height="500"/>
