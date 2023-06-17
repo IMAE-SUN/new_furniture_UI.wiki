@@ -12,7 +12,7 @@ YOLO (You Only Look Once) is an algorithm used to detect objects in images or vi
 > 6. Multi-Scale Detection: YOLO can detect objects of different sizes by using training techniques that consider objects at various scales. This helps it detect both small and large objects effectively.
 
 [YOLOv5](https://github.com/ultralytics/yolov5)
-<p align="center"><img src="https://github.com/IMAE-SUN/new_furniture_UI/assets/87661298/7bb32d83-2d55-4666-80a7-fe48a33cb3aa"/></p>
+<p align="center"><img src="https://github.com/IMAE-SUN/new_furniture_UI/assets/87661298/7bb32d83-2d55-4666-80a7-fe48a33cb3aa" width="200" height="200"/></p>
 
 
 
