@@ -23,14 +23,15 @@ If you have CUDA installed, you can skip this step. Otherwise, follow these inst
 > 5. Open a command prompt or terminal and navigate to the project's folder.
 > 6. Locate the requirements.txt file in the project's folder and copy it to the project's root directory.
 > 7. In the command prompt or terminal, run the following command to install the required packages:  
+
 `pip install -r requirements.txt`
 
 ## 3. Clone the Git Repository (Using Command)
 To clone our Git repository using the command method, execute the following steps:
 
-1. Open a command prompt or terminal.
-2. Navigate to the directory where you want to clone the repository.
-3. Run the following command:
+> 1. Open a command prompt or terminal.
+> 2. Navigate to the directory where you want to clone the repository.
+> 3. Run the following command:
 `git clone https://github.com/your-username/your-repository.git`
 
 Replace your-username with your GitHub username and your-repository with the name of your repository.
