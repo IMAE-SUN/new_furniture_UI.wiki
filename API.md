@@ -38,3 +38,9 @@ To clone our Git repository using the command method, execute the following step
 Replace your-username with your GitHub username and your-repository with the name of your repository.
 
 These instructions should guide you through the installation process of our API. If you encounter any issues, please refer to the troubleshooting section or contact our support team for further assistance.
+
+## 4. How to test
+run:
+`python3 socketHost.py`
+
+then start android studio emulator
