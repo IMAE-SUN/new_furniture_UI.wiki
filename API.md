@@ -1,6 +1,20 @@
 # Welcome
 This is a 가나다 (furniture recommendation application) API document. Here you'll find all the documentation you need to get up and running with our API.
 
+# Yolov5
+What is Yolo?
+YOLO (You Only Look Once) is an algorithm used to detect objects in images or videos. Here's a simplified explanation:
+> 1. Dividing the Image: YOLO takes an image and divides it into a grid of smaller cells.
+> 2. Predictions in Each Cell: Each cell is responsible for making predictions about objects present in that cell. It predicts bounding boxes (rectangles that surround objects) and the probability of each object belonging to different classes (like "car," "person," etc.).
+> 3. Anchor Boxes: YOLO uses pre-defined anchor boxes of different shapes and sizes. It adjusts these anchor boxes to better fit the detected objects.
+> 4. Fast and Efficient: YOLO is designed to be fast and efficient. It doesn't need multiple passes or sliding windows to detect objects, which makes it suitable for real-time applications.
+> 5. Objectness Score: YOLO assigns an "objectness" score to each predicted bounding box. This score indicates how likely the box contains an object, considering both the presence of an object and the accuracy of the box's position.
+> 6. Multi-Scale Detection: YOLO can detect objects of different sizes by using training techniques that consider objects at various scales. This helps it detect both small and large objects effectively.
+[YOLOv5](https://github.com/ultralytics/yolov5)
+![image](https://github.com/IMAE-SUN/new_furniture_UI/assets/87661298/7bb32d83-2d55-4666-80a7-fe48a33cb3aa)
+
+
+
 ## 1. Set-up your server (GPU required) - Install CUDA
 If you have CUDA installed, you can skip this step. Otherwise, follow these instructions to install CUDA:
 
