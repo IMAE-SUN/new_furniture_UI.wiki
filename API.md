@@ -1,5 +1,5 @@
 # Welcome
-### This is a 가나다 (furniture recommendation application) API document. Here you'll find all the documentation you need to get up and running with our API.
+This is a 가나다 (furniture recommendation application) API document. Here you'll find all the documentation you need to get up and running with our API.
 
 ## 1. Set-up your server (GPU required) - Install CUDA
 If you have CUDA installed, you can skip this step. Otherwise, follow these instructions to install CUDA:
