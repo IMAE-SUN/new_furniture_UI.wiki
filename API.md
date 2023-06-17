@@ -35,6 +35,9 @@ YOLO (You Only Look Once) is an algorithm used to detect objects in images or vi
 `import sys`
 `from  PIL  import Image`
 
+<p align="center"><img src="https://github.com/IMAE-SUN/new_furniture_UI/assets/87661298/9a3e0cd2-f93f-4dee-82b9-14c26936eb24" width="300" height="250"/></p>
+
+
 # Mood Classifier
 
 
