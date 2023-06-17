@@ -39,6 +39,22 @@ YOLO (You Only Look Once) is an algorithm used to detect objects in images or vi
 
 
 # Mood Classifier
+> 1. Load the color dataset from 'ColorDataset.csv'.
+> 2. Print the dataset.
+> 3. Extract the 'hsva/h', 'hsva/s', and 'hsva/v' columns from the dataset.
+> 4. Normalize the 'hsva/h' values to the range [0, 2π].
+> 5. Normalize the 'hsva/s' and 'hsva/v' values to the range [0, 1].
+> 6. Combine the normalized values into a new DataFrame.
+> 7. Save the new DataFrame to 'scaled_hsv_dataset.csv'.
+> 8. Normalize the HSV values provided in the code.
+> 9. Calculate the Euclidean distance between the normalized HSV values and each row in the dataset.
+> 10. Find the minimum distance and retrieve the corresponding row from the dataset.
+> 11. Find the rows in the dataset that have the same key value as the row with the minimum distance.
+> 12. Normalize the provided HSV values.
+> 13. Calculate the distances using the normalized HSV values and the dataset.
+> 14. Find the minimum distance and retrieve the corresponding row from the dataset.
+
+<p align="center"><img src="https://github.com/IMAE-SUN/new_furniture_UI/assets/87661298/fdc7b4ff-24fc-4d0d-a86f-22ace9dc22d1" width="450" height="200"/></p>
 
 
 ## 1. Set-up your server (GPU required) - Install CUDA
