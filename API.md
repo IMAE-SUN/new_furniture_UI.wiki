@@ -2,6 +2,19 @@
 ### This is a 가나다 (furniture recommendation application) API document. Here you'll find all the documentation you need to get up and running with our API.
 
 ## 1. Set-up your server (GPU required) - Install CUDA
+If you have CUDA installed, you can skip this step. Otherwise, follow these instructions to install CUDA:
+
+> 1. Visit the NVIDIA website and go to the driver download page.
+> 2. Choose the latest driver that matches your graphics card model and operating system.
+> 3. Download the driver installer and run it.
+> 4. Follow the on-screen instructions to complete the driver installation.
+> 5. Next, download the CUDA Toolkit from the NVIDIA developer website.
+> 6. Search for the CUDA Toolkit and select the version that matches your operating system.
+> 7. Run the CUDA Toolkit installer and follow the instructions to install it.
+> 8. After the installation is complete, configure the environment variables by adding the CUDA-related paths to the PATH variable in the system's "Environment Variables" settings.
+> 9.To verify the installation, open a command prompt or terminal and run nvcc --version to check the CUDA compiler version.
+
+
 ## 2. Clone the Git Repository (Using Download .zip)
 > 1. Go to the repository page on GitHub.
 > 2. Click the "Code" button on the repository page.
