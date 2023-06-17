@@ -10,8 +10,9 @@ YOLO (You Only Look Once) is an algorithm used to detect objects in images or vi
 > 4. Fast and Efficient: YOLO is designed to be fast and efficient. It doesn't need multiple passes or sliding windows to detect objects, which makes it suitable for real-time applications.
 > 5. Objectness Score: YOLO assigns an "objectness" score to each predicted bounding box. This score indicates how likely the box contains an object, considering both the presence of an object and the accuracy of the box's position.
 > 6. Multi-Scale Detection: YOLO can detect objects of different sizes by using training techniques that consider objects at various scales. This helps it detect both small and large objects effectively.
+
 [YOLOv5](https://github.com/ultralytics/yolov5)
-![image](https://github.com/IMAE-SUN/new_furniture_UI/assets/87661298/7bb32d83-2d55-4666-80a7-fe48a33cb3aa)
+<p align="center"><img src="https://github.com/IMAE-SUN/new_furniture_UI/assets/87661298/7bb32d83-2d55-4666-80a7-fe48a33cb3aa"/></p>
 
 
 
