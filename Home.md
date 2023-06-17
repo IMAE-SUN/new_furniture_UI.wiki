@@ -11,6 +11,7 @@
 Due to COVID-19, the concept of many 'spaces' has become important. As you spend more time in your space, such as home or office, interior design is receiving a lot of attention to be relaxed in that space. However, the problem is that the tools available to consumers are limited compared to this growth of interest. Famous furniture brands are mainly foreign brands, and they may not be easily obtained in our country, and it is difficult to receive accurate information. In addition, services consisting of only Korean datasets were hard to find. From this point of view, we wanted to create a furniture recommendation application that forms a dataset of domestic furniture. Not only that, but our application receives the user's needs as an image. In other words, you can get recommendations through the atmosphere you want, not through simple filtering like the service on the market. The input image is analyzed and recommended mainly for furniture that matches the image, which can recommend furniture that matches the consumer's existing space as much as possible, and it can help create not only the existing space but also the wannabe space that consumers want. Through this application, consumers who want to buy furniture from domestic furniture brands and decorate the space in the direction they want will be able to get help more comfortably.
 
 ## Demo
+[https://github.com/IMAE-SUN/new_furniture_UI/wiki/Demo](https://github.com/IMAE-SUN/new_furniture_UI/wiki/Demo)
 
 ## Dataset
 
@@ -31,6 +32,9 @@ To use the project, perform the following steps:
 3. (Include any additional usage instructions or examples)
 
 ## Contributing
+
+
+
 We welcome contributions from the community. To contribute to the project, follow these guidelines:
 
 1. Fork the repository.
