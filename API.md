@@ -41,6 +41,7 @@ These instructions should guide you through the installation process of our API.
 
 ## 4. How to test
 run:
+
 `python3 socketHost.py`
 
 then start android studio emulator
